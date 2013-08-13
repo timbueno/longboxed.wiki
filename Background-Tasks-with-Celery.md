@@ -1,0 +1,1 @@
+[Periodic Tasks - Celery Documentation](http://docs.celeryproject.org/en/latest/userguide/periodic-tasks.html)
