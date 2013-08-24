@@ -8,3 +8,21 @@
 4. You are currently on the `master` branch. Switch to `develop` branch.
     * `git fetch origin`
     * `git checkout -b develop origin/develop`
+5. Open the project in your favorite text editor
+    * Mine happens to be [Sublime Text](http://www.sublimetext.com)
+6. Create a new file based off of: `devops/vars/initial_provision_vars.yml.template`
+7. Save the new file without the `.template` extension
+    * The defaults in this file are enough for a development environment.
+    * We do not keep the actual provision variables in source control to keep our production server secure.
+8. Start the Vagrant development environment
+    * `vagrant up`
+    * The provisioner (ansible) will install all dependencies necessary.
+9. SSH into the Vagrant environment
+    * `vagrant ssh`
+10. Create a python virtualenv for our project
+    * `mkvirtualenv longboxed`
+11. Change into the linked directory. This directory mirrors your local machine!
+    * `cd /vagrant`
+12. Install longboxed python requirements into virtual environment.
+    * `pip install -r requirements.txt`
+13. 
