@@ -6,7 +6,7 @@ Before you start:
     * [Download Vagrant](http://www.vagrantup.com)
     * Install Vagrant with installer
 2. Install Ansible
-    * `pip install ansible`
+`pip install ansible`
 2. Clone into the project:
     * `git clone https://github.com/timbueno/longboxed.git`
 3. Change into the project's working directory
