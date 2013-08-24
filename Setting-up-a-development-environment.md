@@ -21,8 +21,15 @@
     * `vagrant ssh`
 10. Create a python virtualenv for our project
     * `mkvirtualenv longboxed`
+    * The next time you come to work on the project type: `workon longboxed`
 11. Change into the linked directory. This directory mirrors your local machine!
     * `cd /vagrant`
 12. Install longboxed python requirements into virtual environment.
     * `pip install -r requirements.txt`
-13. 
+13. Instantiate the MySQL database
+    * `alembic upgrade head`
+14. Finally, run the longboxed application
+    * `python wsgi.py`
+15. Go to your browser and navigate to the website.
+    * `localhost:3000`
+16. You should see the flask application come to life!
