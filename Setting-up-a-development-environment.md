@@ -16,7 +16,6 @@
     * We do not keep the actual provision variables in source control to keep our production server secure.
 8. Start the Vagrant development environment
     * Start: `vagrant up`
-    * Stop: `vagrant halt`
     * The provisioner (ansible) will install all dependencies necessary.
 9. SSH into the Vagrant environment
     * `vagrant ssh`
@@ -34,3 +33,7 @@
 15. Go to your browser and navigate to the website.
     * `localhost:3000`
 16. You should see the flask application come to life!
+
+Notes:
+    * To stop the Vagrant environment: `vagrant halt`
+    * To destroy (delete) the Vagrant environment: `vagrant destroy`
