@@ -1,3 +1,7 @@
+Before you start:
+* Make sure you have the python package manager, `pip` installed.
+* If you use OSX having `brew` installed might be useful as well.
+
 1. Install Vagrant
     * [Download Vagrant](http://www.vagrantup.com)
     * Install Vagrant with installer
