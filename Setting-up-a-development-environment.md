@@ -35,5 +35,5 @@
 16. You should see the flask application come to life!
 
 Notes:
-    * To stop the Vagrant environment: `vagrant halt`
-    * To destroy (delete) the Vagrant environment: `vagrant destroy`
+* To stop the Vagrant environment: `vagrant halt`
+* To destroy (delete) the Vagrant environment: `vagrant destroy`
