@@ -22,8 +22,10 @@
 10. Create a python virtualenv for our project
     * `mkvirtualenv longboxed`
     * The next time you come to work on the project type: `workon longboxed`
-11. Change into the linked directory. This directory mirrors your local machine!
+11. Change into the linked directory.
     * `cd /vagrant`
+    * This directory mirrors your local machine. Any files placed in the longboxed directory on your local machine appear in the `/vagrant` directory as well.
+    * This allows you to edit files on your local machine and test them in a linux environment seamlessly!
 12. Install longboxed python requirements into virtual environment.
     * `pip install -r requirements.txt`
 13. Instantiate the MySQL database
