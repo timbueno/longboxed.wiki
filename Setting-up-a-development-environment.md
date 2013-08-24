@@ -15,7 +15,8 @@
     * The defaults in this file are enough for a development environment.
     * We do not keep the actual provision variables in source control to keep our production server secure.
 8. Start the Vagrant development environment
-    * `vagrant up`
+    * Start: `vagrant up`
+    * Stop: `vagrant halt`
     * The provisioner (ansible) will install all dependencies necessary.
 9. SSH into the Vagrant environment
     * `vagrant ssh`
