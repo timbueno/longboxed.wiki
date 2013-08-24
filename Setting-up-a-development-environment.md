@@ -37,6 +37,7 @@
 15. Go to your browser and navigate to the website.
     * `localhost:3000`
 16. You should see the flask application come to life!
+    * You do not currently have any comic books in the database.
 
 Notes:
 * To stop the Vagrant environment: `vagrant halt`
