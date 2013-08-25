@@ -63,3 +63,20 @@ Finish working on feature:
 2. Merge in feature: `$ git merge --no-ff feature/cool_new_feature`
 3. Delete feature branch: `$ git branch -d feature/cool_new_feature`
 4. Push `develop` branch to remote: `$ git push origin develop`
+
+
+## git-flow command line program
+
+All of the above and more can be accomplished more quickly and easily with the git-flow command line program created by Vincent Driessen himself. The git-flow project repository is [here](https://github.com/nvie/gitflow).
+
+Basics are listed below but Jeff Kreeftmeijer's blog post describes using `git flow` quite well:
+
+[http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
+
+You can install it with: `$ brew install git-flow`
+
+You must initialize your git repository with git-flow before you use it: `$ git flow init -d`
+
+Begin working on a feature: `git flow feature start cool_new_feature`
+
+Finish working on a feature: `git flow feature finish cool_new_feature`
