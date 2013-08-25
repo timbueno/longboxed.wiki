@@ -4,6 +4,7 @@ Longboxed developers should follow the 'git-flow' version control workflow descr
 
 - [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 - [Git-flow workflow screencast](http://buildamodule.com/video/change-management-and-version-control-deploying-releases-features-and-fixes-with-git-how-to-use-a-scalable-git-branching-model-called-gitflow)
+
 The links are provided for reference, however we will cover the main ideas below.
 
 ### Two Main Branches
