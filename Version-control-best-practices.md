@@ -73,6 +73,8 @@ Basics are listed below but Jeff Kreeftmeijer's blog post describes using `git f
 
 [http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/](http://jeffkreeftmeijer.com/2010/why-arent-you-using-git-flow/)
 
+#### `git flow` Basics
+
 You can install it with: `$ brew install git-flow`
 
 You must initialize your git repository with git-flow before you use it: `$ git flow init -d`
