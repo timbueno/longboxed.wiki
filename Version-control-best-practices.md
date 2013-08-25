@@ -3,8 +3,8 @@ When contributing to longboxed it is good to know the proper way in which to man
 Longboxed developers should follow the 'git-flow' version control workflow described by Vincent Driessen on his blog:
 
 - [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
-
-The link is provided for reference, however we will cover the main ideas below.
+- [Git-flow workflow screencast](http://buildamodule.com/video/change-management-and-version-control-deploying-releases-features-and-fixes-with-git-how-to-use-a-scalable-git-branching-model-called-gitflow)
+The links are provided for reference, however we will cover the main ideas below.
 
 ### Two Main Branches
 
