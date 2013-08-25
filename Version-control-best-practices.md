@@ -60,7 +60,7 @@ Begin working on new feature:
 
 Finish working on feature:
 
-1. Switch to `develop branch:  `$ git checkout develop`
+1. Switch to `develop` branch:  `$ git checkout develop`
 2. Merge in feature: `$ git merge --no-ff feature/cool_new_feature`
 3. Delete feature branch: `$ git branch -d feature/cool_new_feature`
 4. Push `develop` branch to remote: `$ git push origin develop`
