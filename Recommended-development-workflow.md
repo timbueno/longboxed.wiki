@@ -1,18 +1,24 @@
 Set up the developer environment [described](https://github.com/timbueno/longboxed/wiki/Setting-up-a-development-environment) in the wiki.
 
-Once you have set up the developer environment described above, working on the project is as simple as:
+You will have at least two main terminal windows open. One will allow you to interact with the Ubuntu virtual machine provided by the `vagrant` program. The other will allow you to interact with `git` on your local machine for committing changes. You may wish to have a third terminal session to interact with the Ubuntu virtual machine.
+
+Make sure you are currently working in the `develop` branch in your local machines terminal:
+
+- `$ git status`
+
+
+The Ubuntu virtual machine can be started like so:
 
 1. `$ vagrant up`
 2. `$ vagrant ssh`
 3. `$ workon longboxed`
 4. `$ cd /vagrant`
-5. `$ python wsgi.py`
-
-In a separate terminal make sure you are currently working in the `develop` branch:
-
-`$ git status`
 
 You can then edit your code on your local machine as normal. The `/vagrant` directory in the virtual machine is linked to your project directory! 
+
+Try running the program!
+
+- `$ python wsgi.py`
 
 Work on specific features and bug fixes by branching off of the `develop` branch into a branch called `feature/cool_new_feature`. More information can be found on the recommended branching workflow here:
 
