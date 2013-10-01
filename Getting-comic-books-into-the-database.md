@@ -1,13 +1,9 @@
-In one Vagrant console run the Celery app:
+In a Vagrant console: 
 
-`celery -A longboxed.tasks worker`
+1. `workon longboxed`
 
-In another Vagrant console: 
+2. `python manage.py update_database`
 
-1. `python`
+3. `python manage.py schedule_releases`
 
-2. `import longboxed.tasks`
-
-3. `longboxed.tasks.get_new_comics.delay()`
-
-Look at the Vagrant console running the Celery process, it should indicate comic books are being added to the database.
+Look at the logs in the /logs directory. With each command you issue the scripts should populate the logs with  any and all additions it makes to the database. Each command also has a summary output at the end of its execution.
