@@ -18,6 +18,8 @@ Longboxed has a browser administration system.  There are currently three levels
         * User
         * Role
 
+### Creating a Super User from the command line
+
 1. Make sure roles have been created
     * `python manage.py create_roles`
 2. Create a user account
