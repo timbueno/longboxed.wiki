@@ -10,7 +10,7 @@ Longboxed has a browser administration system.  There are currently three levels
         * Title
         * Publisher
 * Super Role (`super`)
-    * Can only be assigned from someone who has access to the command line
+    * Can only be assigned from someone who has access to the command line (or another Super User)
     * Can edit / create / delete the following objects:
         * Issue
         * Title
