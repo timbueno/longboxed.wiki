@@ -34,8 +34,10 @@ Before you start:
     * This allows you to edit files on your local machine and test them in a linux environment seamlessly!
 12. Install longboxed python requirements into virtual environment.
     * `pip install -r requirements.txt`
-13. Instantiate the MySQL database
+13. Instantiate the Postgres database
     * `alembic upgrade head`
+14. Setup Roles for users
+    * `python manage.py create_roles`
 14. Finally, run the longboxed application
     * `python wsgi.py`
 15. Go to your browser and navigate to the website.
