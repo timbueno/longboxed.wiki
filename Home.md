@@ -2,11 +2,13 @@ Welcome to the longboxed wiki!
 
 ### Getting started
 
-[Setting up a development environment](https://github.com/timbueno/longboxed/wiki/Setting-up-a-development-environment)
+1. [Setting up a development environment](https://github.com/timbueno/longboxed/wiki/Setting-up-a-development-environment)
 
-[Getting comic books into the database](https://github.com/timbueno/longboxed/wiki/Getting-comic-books-into-the-database)
+2. [Getting comic books into the database](https://github.com/timbueno/longboxed/wiki/Getting-comic-books-into-the-database)
 
-[Recommended development workflow](https://github.com/timbueno/longboxed/wiki/Recommended-development-workflow)
+3. [Giving yourself administrative privileges](https://github.com/timbueno/longboxed/wiki/Administration)
+
+4. [Recommended development workflow](https://github.com/timbueno/longboxed/wiki/Recommended-development-workflow)
 
 ### Contributing to the project
 
