@@ -12,4 +12,4 @@ Welcome to the longboxed wiki!
 
 ### Contributing to the project
 
-[Version control best practices](https://github.com/timbueno/longboxed/wiki/Version-control-best-practices)
+* [Version control best practices](https://github.com/timbueno/longboxed/wiki/Version-control-best-practices)
