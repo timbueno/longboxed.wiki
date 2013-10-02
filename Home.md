@@ -25,7 +25,6 @@ Welcome to the longboxed wiki!
     * `vagrant ssh`
 * Deleting virtual machine
     * `vagrant destroy`
-
 * Enabling python virtual environment
     * `workon longboxed`
 * Starting development server
