@@ -13,3 +13,20 @@ Welcome to the longboxed wiki!
 ### Contributing to the project
 
 * [Version control best practices](https://github.com/timbueno/longboxed/wiki/Version-control-best-practices)
+
+
+### Quick Tips
+
+* Starting the virtual machine
+    * `vagrant up`
+* Shutting down the virtual machine
+    * `vagrant halt`
+* Logging into virtual machine
+    * `vagrant ssh`
+* Deleting virtual machine
+    * `vagrant destroy`
+
+* Enabling python virtual environment
+    * `workon longboxed`
+* Starting development server
+    * `python wsgi.py`
