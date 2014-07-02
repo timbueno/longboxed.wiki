@@ -32,10 +32,10 @@ All arguments to the api are to be given as url parameters
 
 `GET http://www.longboxed.com/api/v1/users/login`
 
-`GET http://www.longboxed.com/api/v1/<user_id>/pull_list/`
+`GET http://www.longboxed.com/api/v1/users/<user_id>/pull_list/`
 
-`POST http://www.longboxed.com/api/v1/<user_id>/pull_list/`
+`POST http://www.longboxed.com/api/v1/users/<user_id>/pull_list/`
 
-`DELETE http://www.longboxed.com/api/v1/<user_id>/pull_list/`
+`DELETE http://www.longboxed.com/api/v1/users/<user_id>/pull_list/`
 
-`GET http://www.longboxed.com/api/v1/<user_id>/bundles/`
+`GET http://www.longboxed.com/api/v1/users/<user_id>/bundles/`
