@@ -34,8 +34,8 @@ All arguments to the api are to be given as url parameters
 
 `GET http://www.longboxed.com/api/v1/users/<user_id>/pull_list/`
 
-`POST http://www.longboxed.com/api/v1/users/<user_id>/pull_list/`
+`POST http://www.longboxed.com/api/v1/users/<user_id>/pull_list/?title_id={title_id}`
 
-`DELETE http://www.longboxed.com/api/v1/users/<user_id>/pull_list/`
+`DELETE http://www.longboxed.com/api/v1/users/<user_id>/pull_list/?title_id={title_id}`
 
 `GET http://www.longboxed.com/api/v1/users/<user_id>/bundles/`
