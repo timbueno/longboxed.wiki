@@ -6,9 +6,9 @@ All arguments to the api are to be given as url parameters
 
 `GET http://www.longboxed.com/api/v1/issues/?date=2014-06-24`
 
-`GET http://www.longboxed.com/api/v1/<issue_id>`
+`GET http://www.longboxed.com/api/v1/issues/<issue_id>`
 
-`GET http://www.longboxed.com/api/v1/thisweek/`
+`GET http://www.longboxed.com/api/v1/issues/thisweek/`
 
 ### Title Endpoints
 
