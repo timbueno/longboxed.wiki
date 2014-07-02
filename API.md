@@ -1,8 +1,10 @@
 # API Endpoints
 
+All arguments to the api are to be given as url parameters
+
 ### Issue Endpoints
 
-`GET http://www.longboxed.com/api/v1/issues/`
+`GET http://www.longboxed.com/api/v1/issues/?date=2014-06-24`
 
 `GET http://www.longboxed.com/api/v1/<issue_id>`
 
@@ -16,7 +18,7 @@
 
 `GET http://www.longboxed.com/api/v1/titles/<title_id>/issues/`
 
-`GET http://www.longboxed.com/api/v1/titles/autocomplete/`
+`GET http://www.longboxed.com/api/v1/titles/autocomplete/?query=<search_string>`
 
 ### Publisher Endpoints
 
