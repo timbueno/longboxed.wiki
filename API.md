@@ -1,3 +1,3 @@
 API documentation can be found at:
 
-[Longboxed API Documentation](docs.longboxed.apiary.io)
+[Longboxed API Documentation](http://docs.longboxed.apiary.io)
